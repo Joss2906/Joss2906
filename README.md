@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Fullstack Developer with 3 years of expertise<br>🤝 Currently working on AWSoftware
+🔭 Fullstack Developer with 4 years of expertise<br>🤝 Currently working on AWSoftware
 
 
 ## 🌐 Socials:
